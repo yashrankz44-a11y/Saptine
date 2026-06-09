@@ -1,0 +1,19 @@
+{
+  "buildCommand": "npm install",
+  "devCommand": "node server.js",
+  "framework": "nodejs",
+  "functions": {
+    "server.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/server.js"
+    }
+  ],
+  "env": {
+    "PORT": "3000"
+  }
+}
